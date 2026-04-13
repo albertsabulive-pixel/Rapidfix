@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RapidFix</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #0f172a;
+      color: white;
+    }
+    button {
+      padding: 10px 20px;
+      background: #22c55e;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>RapidFix</h1>
+<p>Fast Repairs. Anytime. Anywhere.</p>
+
+<button>Book Now</button>
+
+<h2>Services</h2>
+<p>Car Repair | Phone Repair | Home Appliances</p>
+
+<h2>How it works</h2>
+<p>1. Book a service</p>
+<p>2. Technician arrives</p>
+<p>3. Problem fixed</p>
+
+</body>
+</html>
